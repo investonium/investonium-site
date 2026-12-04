@@ -2,177 +2,96 @@
 <html lang="de">
 <head>
   <meta charset="UTF-8">
-  <title>Investonium</title>
+  <title>Investonium – Investieren beginnt mit Verstehen</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-
-    html {
-      scroll-behavior: smooth;
-    }
-    
-    :root {
-      --primary-color: #205c20;
-      --primary-dark: #174417;
-      --bg-color: #f4f6f5;
-      --text-color: #222;
-      --accent-color: #b08d57; /* edles Gold-Braun */
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-      background: var(--bg-color);
-      color: var(--text-color);
-      min-height: 100vh;
-    }
-
-    header {
-      background: white;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1rem 2rem;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-
-    .logo img {
-      height: 100px;
-      width: auto;
-    }
-
-    .slogan {
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--accent-color);
-      margin-left: 1rem;
-    }
-    
-    nav a {
-      margin-left: 1.5rem;
-      text-decoration: none;
-      color: var(--primary-color);
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-
-    nav a:hover {
-      color: var(--primary-dark);
-    }
-
-    .container {
-      max-width: 800px;
-      margin: 4rem auto;
-      background: white;
-      padding: 2.5rem;
-      border-radius: 16px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
-      text-align: center;
-    }
-
-    h1 {
-      font-size: 2.5rem;
-      color: var(--primary-color);
-      margin-bottom: 1rem;
-    }
-
-    p {
-      font-size: 1.1rem;
-      line-height: 1.6;
-      margin-bottom: 2rem;
-    }
-
-    .button {
-      display: inline-block;
-      background-color: var(--primary-color);
-      color: white;
-      padding: 0.75rem 1.5rem;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-      transition: background-color 0.3s;
-    }
-
-    .button:hover {
-      background-color: var(--primary-dark);
-    }
-
-    .socials {
-      margin-top: 2rem;
-    }
-
-    .socials a {
-      margin: 0 0.5rem;
-      text-decoration: none;
-      color: var(--primary-color);
-      font-weight: bold;
-    }
-
-    footer {
-      text-align: center;
-      padding: 2rem 1rem;
-      font-size: 0.9rem;
-      color: #666;
-    }
-
-    @media (max-width: 600px) {
-      nav a {
-        margin-left: 1rem;
-        font-size: 0.95rem;
-      }
-    }
-  </style>
+  <meta name="description" content="Investonium erklärt Ersteinsteigern die Welt der Geldanlage – verständlich und Schritt für Schritt.">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <div class="ticker" data-widget="ticker" aria-label="Aktuelle Kurse wichtiger Anlageinstrumente"></div>
+
   <header>
-    <div style="display: flex; align-items: center;">
-      <a href="#" class="logo">
+    <div class="brand">
+      <a href="index.html" class="logo">
         <img src="logo.png" alt="Investonium Logo">
       </a>
       <span class="slogan">Investieren beginnt mit Verstehen</span>
-    </div> 
+    </div>
     <nav>
-      <a href="#">Start</a>
-      <a href="#">Über mich</a>
-      <a href="#">Kontakt</a>
+      <a href="index.html" aria-current="page">Start</a>
+      <a href="ueber-mich.html">Über mich</a>
+      <a href="kontakt.html">Kontakt</a>
     </nav>
   </header>
 
-  <main class="container">
-    <h1>Willkommen bei Investonium</h1>
-    <p>
-      Ihre unverbindliche Anlageberatung für Ersteinsteiger.
-    </p>
-    <a href="mehr.html" class="button">Mehr erfahren</a>
+  <div class="layout">
 
-    <div class="socials">
-      <a href="https:https://www.tiktok.com/@lnvestonium?lang=de-DE" target="_blank">TikTok</a>
-      <a href="https://linkedin.com/in/investonium-anlageberatung-ab74a0366" target="_blank">LinkedIn</a>
-      <a href="mailto:investonium.sha@gmail.com">E-Mail</a>
+    <aside class="col-left" aria-label="Anlageinformationen">
+      <section class="panel">
+        <h2>Marktübersicht</h2>
+        <div data-widget="markets"></div>
+      </section>
+    </aside>
+
+    <div class="col-center">
+      <main class="container center first">
+        <h1>Willkommen bei Investonium</h1>
+        <p>Finanzwissen für Ersteinsteiger – verständlich erklärt.</p>
+        <a href="mehr.html" class="button">Mehr erfahren</a>
+
+        <div class="socials">
+          <a href="https://www.tiktok.com/@lnvestonium?lang=de-DE" target="_blank" rel="noopener">TikTok</a>
+          <a href="https://linkedin.com/in/investonium-anlageberatung-ab74a0366" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:investonium.sha@gmail.com">E-Mail</a>
+        </div>
+      </main>
+
+      <section id="mehr-info" class="container center">
+        <h2>Was wir tun</h2>
+        <p>
+          Investonium unterstützt Ersteinsteiger dabei, die Welt der Geldanlage zu verstehen –
+          mit klarer Sprache, verlässlichen Informationen und einfachen Schritten.
+        </p>
+      </section>
     </div>
-  </main>
 
-  <section id="mehr-info" class="container">
-  <h2>Was wir tun</h2>
-  <p>
-    Investonium unterstützt Ersteinsteiger dabei, die Welt der Geldanlage zu verstehen –
-    mit klarer Sprache, vertrauensvoller Beratung und einfachen Schritten.
-  </p>
-</section>
+    <aside class="col-right" aria-label="Analysen und Berichte">
+      <section class="panel">
+        <h2>Analysen und Berichte</h2>
 
+        <article class="report">
+          <span class="meta">Platzhalter</span>
+          <h3>Marktanalyse der Woche</h3>
+          <p>Hier erscheint bald eine kurze Einordnung der wichtigsten Marktbewegungen.</p>
+        </article>
+
+        <article class="report">
+          <span class="meta">Platzhalter</span>
+          <h3>Grundlagen: ETFs erklärt</h3>
+          <p>Hier erscheint bald ein verständlicher Bericht für Ersteinsteiger.</p>
+        </article>
+
+        <article class="report">
+          <span class="meta">Platzhalter</span>
+          <h3>Unternehmensanalyse</h3>
+          <p>Hier erscheint bald eine Analyse zu einem Unternehmen oder Sektor.</p>
+        </article>
+      </section>
+    </aside>
+
+  </div>
 
   <footer>
-    &copy; 2025 Investonium – Alle Rechte vorbehalten.
+    <p>
+      Alle Inhalte dienen ausschließlich der allgemeinen Information und Bildung. Sie sind keine Anlageberatung,
+      keine Anlageempfehlung und keine Aufforderung zum Kauf oder Verkauf von Finanzinstrumenten.
+      Kursdaten stammen von TradingView und können verzögert sein.
+    </p>
+    <p>&copy; 2025 Investonium – Alle Rechte vorbehalten.</p>
+    <p><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></p>
   </footer>
 
+  <script src="site.js"></script>
 </body>
 </html>
-
